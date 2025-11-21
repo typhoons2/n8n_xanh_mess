@@ -1,0 +1,1 @@
+"# n8n_xanh_mess"  initgit add README.mdgit commit -m "first commit"git branch -M mastergit remote add origin https://github.com/typhoons2/n8n_xanh_mess.gitgit push -u origin master
